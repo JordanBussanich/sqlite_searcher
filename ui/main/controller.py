@@ -13,6 +13,7 @@ from typing import TYPE_CHECKING
 if TYPE_CHECKING:
     from .view import MainView
 
+
 class MainController:
     @property
     def view(self) -> MainView:

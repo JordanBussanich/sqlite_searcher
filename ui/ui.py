@@ -25,6 +25,7 @@ def start() -> None:
     i18n.set("skip_locale_root_data", True)
 
     # namespace maps to the View name so ui/translations/en/<namespace>.json
+    # Don't put "en" or "fr" or "es" or whatever in the JSON files themselves.
     i18n.set("filename_format", "{namespace}.{format}")
 
     # Read the locale from the folder names in ui/translations
@@ -32,4 +33,4 @@ def start() -> None:
 
     window = MainWindow(__version__)
 
-    window.open()
+    window.start()

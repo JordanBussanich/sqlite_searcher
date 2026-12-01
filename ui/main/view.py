@@ -13,7 +13,7 @@ from dataclasses import dataclass
 from tkinter import ttk, filedialog, messagebox
 from typing import TYPE_CHECKING
 
-from ..window_manager import *
+from ..window_manager import AbstractView
 
 if TYPE_CHECKING:
     from .controller import MainController

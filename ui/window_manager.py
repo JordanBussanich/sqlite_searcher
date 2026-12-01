@@ -22,11 +22,6 @@ class AbstractWindow(ABC):
         self.controller._view = view
 
 
-    @abstractmethod
-    def open(self) -> None:
-        pass
-
-
 class AbstractView(ABC):
     @property
     @abstractmethod

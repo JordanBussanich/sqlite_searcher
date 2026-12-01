@@ -17,14 +17,14 @@ from ..window_manager import AbstractWindow
 class MainWindow(AbstractWindow):
     def __init__(self, version: str) -> None:
         self.root = tk.Tk()
-        set_theme(self.root)
+        set_theme()
 
         view = MainView(self.root, version)
         controller = MainController()
         super().__init__(view, controller, version)
         
 
-    def open(self) -> None:
+    def start(self) -> None:
         self.root.mainloop()
 
 
